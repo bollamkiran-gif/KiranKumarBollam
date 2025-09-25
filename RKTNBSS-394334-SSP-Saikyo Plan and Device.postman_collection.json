@@ -1,0 +1,4142 @@
+{
+	"info": {
+		"_postman_id": "0642af8a-c5e2-45e6-91d2-648986ddaa9d",
+		"name": "RKTNBSS-394334-SSP-Saikyo Plan and Device",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "33405967"
+	},
+	"item": [
+		{
+			"name": "ProductOfferingRefPlans",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true,
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/catalogManagement/productOffering/50090001",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"catalogManagement",
+						"productOffering",
+						"50090001"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ProductOfferingRefDevice",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true,
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/catalogManagement/productOffering?name=Smartphones&fields=id,name,deviceId,offeringCategory",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"catalogManagement",
+						"productOffering"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "Smartphones"
+						},
+						{
+							"key": "fields",
+							"value": "id,name,deviceId,offeringCategory"
+						},
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "1.generationOftokenId",
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript"
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"if(pm.response.code !== 200){\r",
+							"   postman.setNextRequest(null);\r",
+							"}\r",
+							"\r",
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							"\r",
+							"\r",
+							"bodyValue = JSON.parse(responseBody)\r",
+							"bodyData = bodyValue.access_token\r",
+							"pm.environment.set(\"token\", bodyData)\r",
+							"\r",
+							"\r",
+							"\r",
+							""
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "text"
+					},
+					{
+						"key": "grant_type",
+						"value": "authorization_code",
+						"type": "text"
+					},
+					{
+						"key": "client_id",
+						"value": "rmn_app_web",
+						"type": "text"
+					},
+					{
+						"key": "client_secret",
+						"value": "ClientSecret",
+						"type": "text"
+					},
+					{
+						"key": "code",
+						"value": "apiCases",
+						"type": "text"
+					},
+					{
+						"key": "redirect_uri",
+						"value": "RedirectUri",
+						"type": "text"
+					},
+					{
+						"key": "scope",
+						"value": "memberinfo_read_safebulk,memberinfo_read_point,memberinfo_get_card_token,30days@Access,90days@Refresh",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://172.23.254.2:8080/mockingbird-transport-rest/engine/token/grant_type=authorization_code",
+					"protocol": "http",
+					"host": [
+						"172",
+						"23",
+						"254",
+						"2"
+					],
+					"port": "8080",
+					"path": [
+						"mockingbird-transport-rest",
+						"engine",
+						"token",
+						"grant_type=authorization_code"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "2.attentionNews",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true,
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/integration/cms/attentionNews",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"integration",
+						"cms",
+						"attentionNews"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "3.ProductOffering",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});\r",
+							"\r",
+							"bodyValue = JSON.parse(responseBody)\r",
+							"bodyData = bodyValue[0].id\r",
+							"console.log(\"id=\" + bodyData)\r",
+							"pm.environment.set(\"Plan_idk\", bodyData)"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true,
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "pm.test(\"Status code is 200\", function () {\r\n    pm.response.to.have.status(200);\r\n});\r\n\r\nbodyValue = JSON.parse(responseBody)\r\nbodyData = bodyValue[0].id\r\nconsole.log(\"id=\" + bodyData)\r\npm.environment.set(\"Plan_idk\", bodyData)",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/catalogManagement/productOffering?offeringCategories.code=Mobile+Plans&businessDomain=VOICE&fields=id,businessDomain, name,labels,code",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"catalogManagement",
+						"productOffering"
+					],
+					"query": [
+						{
+							"key": "offeringCategories.code",
+							"value": "Mobile+Plans"
+						},
+						{
+							"key": "businessDomain",
+							"value": "VOICE"
+						},
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						},
+						{
+							"key": "fields",
+							"value": "id,businessDomain, name,labels,code"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "4.LightSalesOrder",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"pm.environment.set(\"SOIDk\", payload.id)\r",
+							"});"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"jsonOffering\": {\r\n        \"id\": {{Plan_idk}}\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/orderManagement/light/customerAccount/9152876920613071183/salesOrder?shoppingCartType=SSP+Shopping+Cart",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"orderManagement",
+						"light",
+						"customerAccount",
+						"9152876920613071183",
+						"salesOrder"
+					],
+					"query": [
+						{
+							"key": "shoppingCartType",
+							"value": "SSP+Shopping+Cart"
+						},
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "5.ProductOffering device",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"pm.environment.set(\"smartphone_idk\", payload[0].id)\r",
+							"pm.environment.set(\"device_idk\", payload[0].deviceId)\r",
+							"pm.environment.set(\"topoffer_namek\", payload[0].offeringCategory.name)\r",
+							"});"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true,
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/catalogManagement/productOffering?fields=id,name,deviceId,offeringCategory&name=Galaxy S23 Phantom Black",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"catalogManagement",
+						"productOffering"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						},
+						{
+							"key": "fields",
+							"value": "id,name,deviceId,offeringCategory"
+						},
+						{
+							"key": "name",
+							"value": "Galaxy S23 Phantom Black"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "6.CheckItems",
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "[\r\n    {\r\n        \"deviceType\": \"1\",\r\n        \"itemId\": \"{{device_idk}}\"\r\n    }\r\n    \r\n]",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/telephoneMaster/checkItems",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"telephoneMaster",
+						"checkItems"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "7.ProductOfferingTechnicalTopOffering",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"pm.environment.set(\"topsmartphone_idk\", payload[0].id)\r",
+							"});"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true,
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/catalogManagement/productOffering?fields=id,name&name={{topoffer_namek}}",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"catalogManagement",
+						"productOffering"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						},
+						{
+							"key": "fields",
+							"value": "id,name"
+						},
+						{
+							"key": "name",
+							"value": "{{topoffer_namek}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "8.Orderitemdevice",
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"jsonOffering\": {\r\n        \"offerings\": [\r\n            {\r\n                \"chars\": {\r\n                    \"9146341443813601416\": \"Retail\"\r\n                },\r\n                \"id\": {{smartphone_idk}}\r\n            }\r\n        ],\r\n        \"id\": {{topsmartphone_idk}}\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/orderManagement/light/orderItem/{{SOIDk}}/orderItem?salesOrderId={{SOIDk}}",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"orderManagement",
+						"light",
+						"orderItem",
+						"{{SOIDk}}",
+						"orderItem"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						},
+						{
+							"key": "salesOrderId",
+							"value": "{{SOIDk}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "9.Orderitemdevice tokenId",
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript"
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"pm.environment.set(\"easy_idk\", payload.easy_id)\r",
+							"});"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"token\" : \"{{token}}\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/customerManagement/customerAccount/tokenId",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"customerManagement",
+						"customerAccount",
+						"tokenId"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "10.Orderitemdevice easyid",
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript"
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(404);\r",
+							"});"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"easyId\": \"{{easy_idk}}\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/customerManagement/customerAccount/easyid",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"customerManagement",
+						"customerAccount",
+						"easyid"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "11.customerInfo",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"pm.environment.set(\"cityk\", payload.city)\r",
+							"pm.environment.set(\"streetk\", payload.street)\r",
+							"pm.environment.set(\"rakutenSuperPointsRankk\", payload.rakutenSuperPointsRank)\r",
+							"pm.environment.set(\"rakutenSuperPointsAccountNumberk\", payload.rakutenSuperPointsAccountNumber)\r",
+							"var responseData = pm.response.json();\r",
+							"// Loop through the properties in the response and add them to the environment\r",
+							"for (var key in responseData) {\r",
+							"    if (responseData.hasOwnProperty(key)) {\r",
+							"        pm.environment.set(key, responseData[key]);\r",
+							"    }\r",
+							"}\r",
+							"var originalBirthDay = pm.environment.get(\"birthDay\");\r",
+							"var unixBirthDay = Date.parse(originalBirthDay);\r",
+							"pm.environment.set(\"unixBirthDay\", unixBirthDay);\r",
+							"\r",
+							"\r",
+							"var currentTimestamp = Math.floor(new Date().getTime());\r",
+							"// Save the current timestamp in the environment\r",
+							"pm.environment.set(\"currentDateUnixTimestamp\", currentTimestamp);\r",
+							"});"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"token\": \"{{token}}\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/customerManagement/customerAccount/customerInfo",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"customerManagement",
+						"customerAccount",
+						"customerInfo"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "12.prefectures",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"pm.environment.set(\"prefecturename\", payload[0].name)\r",
+							"pm.environment.set(\"prefectureid\", payload[0].id)\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				},
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/prefecturesService/prefectures?sort=orderNumber",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"prefecturesService",
+						"prefectures"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						},
+						{
+							"key": "sort",
+							"value": "orderNumber"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "13.attributeOccupation",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"pm.environment.set(\"Occupationname\", payload[0].name)\r",
+							"pm.environment.set(\"OccupationId\", payload[0].id)\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				},
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/value/attribute?attrName=Occupation",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"value",
+						"attribute"
+					],
+					"query": [
+						{
+							"key": "attrName",
+							"value": "Occupation"
+						},
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "14.pointsAmount",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"pm.environment.set(\"rankk\", payload.rank)\r",
+							"});\r",
+							""
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"accessToken\": \"{{token}}\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/billingManagement/billingAccount/pointsAmount",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"billingManagement",
+						"billingAccount",
+						"pointsAmount"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "15.Createcustomer",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"pm.environment.set(\"billingAccountId\", payload.billingAccount.id);\r",
+							"pm.environment.set(\"customerLocations\", payload.customerAccount.customerLocations[0].id)\r",
+							"pm.environment.set(\"customerAccount_id\", payload.customerAccount.id)\r",
+							"});"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"9152876920613071183\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"billingAccount\": {\r\n        \"customerId\": \"9152876920613071183\",\r\n        \"paymentType\": {\r\n            \"listValueId\": \"9155468810713805865\"\r\n        }\r\n    },\r\n    \"customerAccount\": {\r\n        \"zipCode\": \"1580094\",\r\n        \"prefecture\": \"{{prefecturename}}\",\r\n        \"city\": \"{{cityk}}\",\r\n        \"townArea\": \"{{streetk}}\",\r\n        \"rakutenSuperPointRank\": \"{{rakutenSuperPointsRankk}}\",\r\n        \"lowLevelAddress\": \"\",\r\n        \"rakutenSuperPointsAccountNumber\": \"{{rakutenSuperPointsAccountNumberk}}\",\r\n        \"accessToken\": \"{{token}}\",\r\n        \"refreshTokenExpirationDate\": 1712229666280,\r\n        \"prefectureId\": \"{{prefectureid}}\",\r\n        \"resetIdmsStatus\": true,\r\n        \"accessTokenExpirationDate\": 1707045666280,\r\n        \"easyId\": \"{{easy_idk}}\",\r\n        \"customerCategory\": {\r\n            \"id\": \"9145846203913115265\"\r\n        },\r\n        \"contacts\": [\r\n            {\r\n                \"firstNameKana\": \"タロウ{{easy_idk}}\",\r\n                \"birthday\": {{unixBirthDay}},\r\n                \"firstName\": \"TestRak{{easy_idk}}\",\r\n                \"lastName\": \"TestRak{{easy_idk}}\",\r\n                \"occupation\": {\r\n                   \"name\": \"{{Occupationname}}\",\r\n                    \"id\": \"{{OccupationId}}\"\r\n                },\r\n                \"gender\": \"Male\",\r\n                \"contactMethods\": [\r\n                    {\r\n                        \"contactMethodType\": {\r\n                            \"name\": \"Primary\",\r\n                            \"id\": \"9135207080013612934\"\r\n                        },\r\n                        \"value\": \"kiran{{easy_idk}}@testmail.netcracker.com\",\r\n                        \"@type\": \"Email\"\r\n                    },\r\n                    {\r\n                        \"contactMethodType\": {\r\n                            \"name\": \"Primary\",\r\n                            \"id\": \"9135207080013612949\"\r\n                        },\r\n                        \"value\": \"07055816910\",\r\n                        \"@type\": \"PhoneNumber\"\r\n                    }\r\n                ],\r\n                \"language\": \"9140398094013272294\",\r\n                \"detailedOccupation\": \"\",\r\n                \"lastNameKana\": \"ラクテンモバイル\",\r\n                \"status\": \"Active\"\r\n            }\r\n        ],\r\n        \"status\": \"Prospect\",\r\n        \"refreshToken\": \"DJpdvzU2zu4RG8o1r8mQpzCfMtA0oH5i3oL0F3hRriA\",\r\n        \"agreeForReceivingData\": true\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/customerManagement/customerAccount/billingAccount/create",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"customerManagement",
+						"customerAccount",
+						"billingAccount",
+						"create"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "16.deanonymizeSalesOrder",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"pm.environment.set(\"fullSalesOrderId\", payload.id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							"var jsonData = JSON.parse(responseBody);\r",
+							"var smartphonesOrderItem = jsonData.orderItems.find(orderItem=>orderItem.offer.code === \"Smartphones\");\r",
+							"var deviceOrderItem = smartphonesOrderItem.orderItems[0];\r",
+							"var planOrderItem = jsonData.orderItems.find(orderItem=>orderItem.offer.code === \"Rakuten SAIKYO Plan\");\r",
+							"var lineOI = planOrderItem.orderItems[0];\r",
+							"var orderItems = lineOI.orderItems;\r",
+							"var phoneOrderItem = orderItems.find(orderItem=>orderItem.offer.code === \"New SIM Card\");\r",
+							"var phoneOrderItemRegular = orderItems.find(orderItem=>orderItem.offer.code === \"Regular Phone Number\");\r",
+							"pm.environment.set(\"device_order_id\", deviceOrderItem.id)\r",
+							"pm.environment.set(\"simcart_order_id\", phoneOrderItem.id)\r",
+							"pm.environment.set(\"phoneOrderItemRegularId\", phoneOrderItemRegular.id)"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/orderManagement/light/deanonymizeSalesOrder?shoppingCartType=SSP+Shopping+Cart&salesOrderId={{SOIDk}}&customerLocationId={{customerLocations}}&billingAccountId={{billingAccountId}}",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"orderManagement",
+						"light",
+						"deanonymizeSalesOrder"
+					],
+					"query": [
+						{
+							"key": "shoppingCartType",
+							"value": "SSP+Shopping+Cart"
+						},
+						{
+							"key": "salesOrderId",
+							"value": "{{SOIDk}}"
+						},
+						{
+							"key": "customerLocationId",
+							"value": "{{customerLocations}}"
+						},
+						{
+							"key": "billingAccountId",
+							"value": "{{billingAccountId}}"
+						},
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "17.bulkCreateCard",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"//pm.environment.set(\"topsmartphone_idk\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"customerId\": \"{{customerAccount_id}}\",\r\n    \"accessToken\": \"{{token}}\",\r\n    \"billingAccountId\": \"{{billingAccountId}}\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/paymentInstrument/customerAccount/{{customerAccount_id}}/paymentCard/bulkCreateCard?synchronous=true",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"paymentInstrument",
+						"customerAccount",
+						"{{customerAccount_id}}",
+						"paymentCard",
+						"bulkCreateCard"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						},
+						{
+							"key": "synchronous",
+							"value": "true"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "18.SaveSalesOrder",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"//pm.environment.set(\"topsmartphone_idk\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/orderManagement/salesOrder/{{fullSalesOrderId}}/save",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"orderManagement",
+						"salesOrder",
+						"{{fullSalesOrderId}}",
+						"save"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "19.updateKYCType",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"//pm.environment.set(\"topsmartphone_idk\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				},
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/customerManagement/customerAccount/{{customerAccount_id}}/handleKyc?kycType=KYC+on+Delivery",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"customerManagement",
+						"customerAccount",
+						"{{customerAccount_id}}",
+						"handleKyc"
+					],
+					"query": [
+						{
+							"key": "kycType",
+							"value": "KYC+on+Delivery"
+						},
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "20.OrderItem Delivery",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 201\", function () {\r",
+							"pm.response.to.have.status(201);\r",
+							"});\r",
+							"\r",
+							"var jsonData = JSON.parse(responseBody);\r",
+							"var deliveryOrderItem = jsonData.orderItems.find(orderItem=>orderItem.offer.code === \"Delivery\");\r",
+							"pm.environment.set(\"delivery_order_id\", deliveryOrderItem.id)\r",
+							"\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"offerings\": [\r\n        {\r\n            \"id\": 50090001\r\n        }\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/orderManagement/salesOrder/{{fullSalesOrderId}}/orderItem?locationId={{customerLocations}}",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"orderManagement",
+						"salesOrder",
+						"{{fullSalesOrderId}}",
+						"orderItem"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						},
+						{
+							"key": "locationId",
+							"value": "{{customerLocations}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "21.OrderItemUpdate",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"//pm.environment.set(\"\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"offerings\": [\r\n        {\r\n            \"chars\": {\r\n                \"9155829992713343120\": \"Delivery\"\r\n            },\r\n            \"id\": {{device_order_id}}\r\n        },\r\n        {\r\n            \"chars\": {\r\n                \"9155829992713343120\": \"Delivery\"\r\n            },\r\n            \"id\": {{simcart_order_id}}\r\n        },\r\n        {\r\n            \"chars\": {\r\n                \"9157480886013935168\": \"9157480888413935168\"\r\n            },\r\n            \"id\": {{delivery_order_id}}\r\n        }\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/orderManagement/orderItems/update?salesOrderId={{fullSalesOrderId}}",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"orderManagement",
+						"orderItems",
+						"update"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						},
+						{
+							"key": "salesOrderId",
+							"value": "{{fullSalesOrderId}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "22.availablePhones",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"pm.environment.set(\"mobileNumberid\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				},
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/phoneManagement/availablePhones?customerId={{customerAccount_id}}&salesOrderId={{fullSalesOrderId}}",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"phoneManagement",
+						"availablePhones"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						},
+						{
+							"key": "customerId",
+							"value": "{{customerAccount_id}}"
+						},
+						{
+							"key": "salesOrderId",
+							"value": "{{fullSalesOrderId}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "23.SalesOrderSave",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"//pm.environment.set(\"\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/orderManagement/salesOrder/{{fullSalesOrderId}}/save",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"orderManagement",
+						"salesOrder",
+						"{{fullSalesOrderId}}",
+						"save"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "24.Reserve",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"//pm.environment.set(\"\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				},
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/phoneManagement/phoneNumber/{{mobileNumberid}}/reserve?salesOrderId={{fullSalesOrderId}}&customerId={{customerAccount_id}}",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"phoneManagement",
+						"phoneNumber",
+						"{{mobileNumberid}}",
+						"reserve"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						},
+						{
+							"key": "salesOrderId",
+							"value": "{{fullSalesOrderId}}"
+						},
+						{
+							"key": "customerId",
+							"value": "{{customerAccount_id}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "25.OrderItemUpdatePhone",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"//pm.environment.set(\"\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"chars\": {\r\n        \"Phone Number\": \"{{mobileNumberid}}\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/orderManagement/orderItem/{{phoneOrderItemRegularId}}?salesOrderId={{fullSalesOrderId}}",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"orderManagement",
+						"orderItem",
+						"{{phoneOrderItemRegularId}}"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						},
+						{
+							"key": "salesOrderId",
+							"value": "{{fullSalesOrderId}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "26.requireContractProcess",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"//pm.environment.set(\"\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/orderManagement/contract/{{fullSalesOrderId}}/requireContractProcess",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"orderManagement",
+						"contract",
+						"{{fullSalesOrderId}}",
+						"requireContractProcess"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "27.DeliveryAddressOrderitemupdate",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"//pm.environment.set(\"\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"offerings\": [\r\n        {\r\n            \"chars\": {\r\n                \"9152585506813726931\": \"1580094\",\r\n                \"9152585506813726922\": \"ラクテンモバイル タロウ\",\r\n                \"9157480771113934037\": \"1993-11-15T00:00:00+09:00\",\r\n                \"9152585506813726945\": \"北海道 世田谷区 大通東一条北１－１５－２\",\r\n                \"9152585506813726956\": \"07055816910\",\r\n                \"9152585506813726914\": \"TestRak TestRak\",\r\n                \"9155666007465307043\": \"{\\\"zipCode\\\":\\\"1580094\\\",\\\"prefecture\\\":\\\"Ｔｏｋｙｏ\\\",\\\"prefectureId\\\":\\\"9153645316113107853\\\",\\\"city\\\":\\\"大通東一条北１\\\",\\\"townArea\\\":\\\"大通東一条北１－１５－２\\\",\\\"lowLevelAddress\\\":\\\"\\\",\\\"isAnotherAddress\\\":false,\\\"resetIdmsStatus\\\":false}\"\r\n            },\r\n            \"id\": {{delivery_order_id}}\r\n        }\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/orderManagement/orderItems/update?salesOrderId={{fullSalesOrderId}}",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"orderManagement",
+						"orderItems",
+						"update"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						},
+						{
+							"key": "salesOrderId",
+							"value": "{{fullSalesOrderId}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "28. paymentInstrument",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"pm.environment.set(\"cardInstrumentsId\", payload.cardInstruments[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				},
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/paymentInstrument/customerAccount/{{customerAccount_id}}/paymentInstruments",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"paymentInstrument",
+						"customerAccount",
+						"{{customerAccount_id}}",
+						"paymentInstruments"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "29.updateSalesOrderHikariService",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"//pm.environment.set(\"\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"chars\": {\r\n        \"9155295908613570355\": \"Yes\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/orderManagement/salesOrder/{{fullSalesOrderId}}",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"orderManagement",
+						"salesOrder",
+						"{{fullSalesOrderId}}"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "30.PaymentMandate",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"//pm.environment.set(\"\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"billingAccountId\": \"{{billingAccountId}}\",\r\n    \"paymentInstrumentId\": \"{{cardInstrumentsId}}\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/paymentInstrument/paymentMandate",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"paymentInstrument",
+						"paymentMandate"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "31.updateBillingAccount",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"//pm.environment.set(\"\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"superPoints\": \"0\",\r\n    \"id\": \"{{billingAccountId}}\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/billingManagement/customerAccount/{{customerAccount_id}}/updateBillingAccount",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"billingManagement",
+						"customerAccount",
+						"{{customerAccount_id}}",
+						"updateBillingAccount"
+					],
+					"query": [
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "32.submitAggregateSalesOrder",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"pm.response.to.have.status(200);\r",
+							"var payload = pm.response.json();\r",
+							"//pm.environment.set(\"\", payload[0].id)\r",
+							"});\r",
+							"\r",
+							"\r",
+							" "
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"user-agent": true,
+					"connection": true,
+					"accept": true,
+					"accept-encoding": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "xml",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Accept",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Basic-Authorization",
+						"value": "Basic dGJhcGk6bmV0Y3JhY2tlcg==",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Trusted application=\"Web Self-Service\",username=\"{{customerAccount_id}}\"",
+						"type": "text"
+					},
+					{
+						"key": "DoAs",
+						"value": "userid=\"9161965976213333638\"",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Language",
+						"value": "en_US",
+						"type": "text"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json,text/html,application/xhtml+xml,application/xml,application/json;q=0.9,image/webp,*/*;q=0.8",
+						"type": "text"
+					},
+					{
+						"key": "Accept-Encoding",
+						"value": "deflate,gzip,x-gzip",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json;charset=UTF-8",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"createdPayBody\" : {\r\n    \"billingAccountId\" : \"{{billingAccountId}}\",\r\n    \"paymentInstrumentId\" : \"{{cardInstrumentsId}}\",\r\n    \"salesOrderId\" : \"{{fullSalesOrderId}}\",\r\n    \"ipAddress\" : \"\",\r\n    \"superPoints\" : \"0\",\r\n    \"threeDSecure\" : {\r\n      \"merchantId\" : \"5006880900060\",\r\n      \"merchantName\" : \"RAKUTEN MOBILE DEVICE\",\r\n      \"authenticationIndicatorType\" : \"payment_transaction\"\r\n    }\r\n  }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{host}}/api/v1/orderManagement/salesOrder/ecommerce/submit/aggregated?verificationNeeded=false&salesOrderId={{fullSalesOrderId}}&customerId={{customerAccount_id}}",
+					"host": [
+						"{{host}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"orderManagement",
+						"salesOrder",
+						"ecommerce",
+						"submit",
+						"aggregated"
+					],
+					"query": [
+						{
+							"key": "verificationNeeded",
+							"value": "false"
+						},
+						{
+							"key": "value",
+							"value": "221",
+							"disabled": true
+						},
+						{
+							"key": "salesOrderId",
+							"value": "{{fullSalesOrderId}}"
+						},
+						{
+							"key": "customerId",
+							"value": "{{customerAccount_id}}"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
